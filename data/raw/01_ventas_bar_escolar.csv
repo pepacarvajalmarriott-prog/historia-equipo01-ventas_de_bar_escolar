@@ -1,0 +1,362 @@
+id_venta,fecha,dia_semana,jornada,producto,categoria,cantidad,precio_unitario,total,forma_pago
+V0110,2026-09-21,Lunes,Matutina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0236,2026-10-13,Martes,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Tarjeta del colegio
+V0235,2026-10-13,Martes,Matutina,Empanada,Comida,3,0.75,2.25,Efectivo
+V0004,2026-09-01,Martes,Matutina,Sánduche,Comida,3,1.25,3.75,Transferencia
+V0173,2026-10-01,Jueves,Matutina,Fruta picada,Snack saludable,3,1.0,"3,0",Transferencia
+V0326,2026-10-28,Miércoles,Matutina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0198,2026-10-06,Martes,Matutina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0024,2026-09-03,Jueves,Vespertina,Papas fritas,Snack,4,0.6,2.4,Tarjeta del colegio
+V0274,2026-10-20,Martes,Matutina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0300,2026-10-23,Viernes,Matutina,,Bebida,2,0.75,1.5,Efectivo
+V0289,2026-10-22,Jueves,Vespertina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0220,2026-10-09,Viernes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Efectivo
+V0338,2026-10-29,Jueves,Vespertina,Sánduche,Comida,1,1.25,1.25,Transferencia
+V0285,2026-10-21,Miércoles,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0155,2026-09-28,Lunes,Vespertina,Papas fritas,Snack,1,0.6,0.6,Efectivo
+V0052,2026-09-09,Miércoles,Vespertina,Cola,Bebida,2,0.75,1.5,Tarjeta del colegio
+V0342,2026-10-29,Jueves,Vespertina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0336,2026-10-29,Jueves,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Transferencia
+V0160,2026-09-29,Martes,Vespertina,Fruta picada,Snack saludable,2,1.0,2.0,Transferencia
+V0099,2026-09-18,Viernes,Matutina,Bolón,Comida,1,1.5,1.5,Tarjeta del colegio
+V0085,2026-09-16,Miércoles,Vespertina,Jugo natural,Bebida,3,0.8,2.4,Efectivo
+V0222,2026-10-09,Viernes,Matutina,Agua,Bebida,4,0.5,2.0,Transferencia
+V0226,2026-10-12,Lunes,Vespertina,Yogur,Snack saludable,,0.9,2.7,Efectivo
+V0113,2026-09-21,Lunes,Matutina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0291,2026-10-22,Jueves,Matutina,Bolón,Comida,3,1.5,4.5,Transferencia
+V0253,15/10/2026,Jueves,Vespertina,Bolón,Comida,4,1.5,6.0,Tarjeta del colegio
+V0145,2026-09-25,Viernes,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Transferencia
+V0178,2026-10-01,Jueves,Vespertina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0035,2026-09-07,Lunes,Vespertina,Sánduche,Comida,1,1.25,1.25,Efectivo
+V0124,2026-09-23,Miércoles,Vespertina,Sánduche,Comida,3,1.25,3.75,EFECTIVO
+V0123,2026-09-22,Martes,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0204,2026-10-07,Miércoles,Matutina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0068,2026-09-11,Viernes,Matutina,Cola,Bebida,4,0.75,3.0,Tarjeta del colegio
+V0309,2026-10-26,Lunes,Vespertina,Cola,Bebida,3,,2.25,Efectivo
+V0133,2026-09-24,Jueves,Vespertina,Galletas,Snack,3,0.4,1.2,Efectivo
+V0248,2026-10-14,Miércoles,Matutina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0073,2026-09-14,Lunes,Vespertina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0180,2026-10-01,Jueves,Matutina,Fruta picada,Snack saludable,2,1.0,"2,0",Efectivo
+V0244,2026-10-14,Miércoles,Vespertina,Galletas,Snack,4,0.4,1.6,Tarjeta del colegio
+V0066,2026-09-11,Viernes,Vespertina,Jugo natural,Bebida,4,0.8,3.2,Tarjeta del colegio
+V0158,2026-09-28,Lunes,Vespertina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0190,2026-10-05,Lunes,Vespertina,Papas fritas,Snack,3,0.6,1.8,Transferencia
+V0026,2026-09-04,Viernes,Vespertina,Yogur,Snack saludable,1,0.9,0.9,EFECTIVO
+V0109,2026-09-21,Lunes,Vespertina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0165,2026-09-29,Martes,Vespertina,Papas fritas,Snack,1,0.6,0.6,Tarjeta del colegio
+V0302,2026-10-23,Viernes,Vespertina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0066,2026-09-11,Viernes,Vespertina,Jugo natural,Bebida,4,0.8,3.2,Tarjeta del colegio
+V0212,2026-10-08,Jueves,Vespertina,Bolón,Comida,2,1.5,3.0,Efectivo
+V0157,2026-09-28,Lunes,Matutina,Papas fritas,Snack,4,0.6,2.4,efectivo
+V0098,2026-09-18,Viernes,Matutina,Bolón,Comida,2,1.5,3.0,Efectivo
+V0254,2026-10-15,Jueves,Vespertina,Sánduche,Comida,2,1.25,2.5,Efectivo
+V0171,2026-09-30,Miércoles,Vespertina,Agua,Bebida,4,0.5,2.0,Tarjeta del colegio
+V0039,2026-09-07,Lunes,Matutina,Bolón,Comida,2,1.5,3.0,Efectivo
+V0152,2026-09-28,Lunes,Matutina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0064,2026-09-11,Viernes,Vespertina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0321,2026-10-27,Martes,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Transferencia
+V0311,2026-10-26,Lunes,Matutina,Sánduche,Comida,2,1.25,2.5,Tarjeta del colegio
+V0111,2026-09-21,Lunes,Vespertina,Cola,Bebida,4,0.75,3.0,Transferencia
+V0210,2026-10-08,Jueves,Matutina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0316,2026-10-27,Martes,Vespertina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0015,2026-09-03,Jueves,Vespertina,Sánduche,Comida,4,1.25,5.0, Efectivo
+V0132,2026-09-24,Jueves,Vespertina,Yogur,Snack saludable,3,0.9,2.7,Efectivo
+V0139,2026-09-24,Jueves,Vespertina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0284,2026-10-21,Miércoles,Matutina,Sánduche,Comida,1,1.25,1.25,Tarjeta del colegio
+V0148,2026-09-25,Viernes,Matutina,Papas fritas,Snack,3,0.6,1.8,Transferencia
+V0227,12/10/2026,Lunes,Vespertina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0129,2026-09-23,Miércoles,Vespertina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0128,2026-09-23,Miércoles,Vespertina,Jugo natural,Bebida,2,0.8,1.6,Transferencia
+V0138,2026-09-24,Jueves,Vespertina,Empanada,Comida,1,0.75,0.75,Transferencia
+V0075,2026-09-14,Lunes,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Transferencia
+V0077,2026-09-15,Martes,Matutina,Bolón,Comida,1,,1.5,Efectivo
+V0106,2026-09-18,Viernes,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0003,2026-09-01,Martes,Vespertina,Galletas,Snack,2,0.4,0.8,Efectivo
+V0308,2026-10-26,Lunes,Vespertina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0293,2026-10-22,Jueves,Matutina,Yogur,Snack saludable,2,0.9,1.8,Efectivo
+V0182,2026-10-02,Viernes,Matutina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0273,2026-10-20,Martes,Vespertina,Fruta picada,Snack saludable,3,1.0,3.0,Efectivo
+V0135,2026-09-24,Jueves,Matutina,Bolón,Comida,4,1.5,6.0,Transferencia
+V0216,2026-10-08,Jueves,Matutina,GALLETAS,Snack,3,0.4,1.2,Efectivo
+V0339,2026-10-29,Jueves,Matutina,Papas fritas,Snack,2,0.6,1.2,Tarjeta del colegio
+V0348,2026-10-30,Viernes,Matutina,Empanada,Comida,4,0.75,3.0,Efectivo
+V0201,2026-10-07,Miércoles,Matutina,Sánduche,Comida,1,1.25,1.25,Efectivo
+V0261,2026-10-16,Viernes,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0272,2026-10-19,Lunes,Vespertina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0233,2026-10-12,Lunes,Vespertina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0218,2026-10-09,Viernes,Matutina,Papas fritas,Snack,2,0.6,1.2,Efectivo
+V0230,2026-10-12,Lunes,Vespertina,agua,Bebida,2,0.5,1.0,Tarjeta del colegio
+V0247,2026-10-14,Miércoles,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Transferencia
+V0249,2026-10-15,Jueves,Matutina,Empanada,Comida,1,0.75,0.75,Transferencia
+V0114,2026-09-21,Lunes,Vespertina,Sánduche,Comida,3,1.25,3.75,Transferencia
+V0211,2026-10-08,Jueves,Matutina,Bolón,Comida,4,1.5,6.0,Tarjeta del colegio
+V0081,2026-09-15,Martes,Vespertina,Papas fritas,Snack,1,0.6,0.6,Transferencia
+V0079,2026-09-15,Martes,Matutina,Cola,Bebida,1,0.75,0.75,Transferencia
+V0021,2026-09-03,Jueves,Vespertina,Jugo natural,Bebida,4,0.8,3.2,Efectivo
+V0335,2026-10-29,Jueves,Matutina,Sánduche,Comida,3,1.25,3.75,Transferencia
+V0330,2026-10-28,Miércoles,Vespertina,Galletas,Snack,3,0.4,1.2,Transferencia
+V0257,2026-10-16,Viernes,Vespertina,Empanada,Comida,2,0.75,1.5,Efectivo
+V0183,2026-10-02,Viernes,Vespertina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0141,2026-09-25,Viernes,Vespertina,Cola,Bebida,2,0.75,1.5,Efectivo
+V0194,2026-10-06,Martes,Vespertina,Sánduche,Comida,4,1.25,5.0,Tarjeta del colegio
+V0130,2026-09-23,Miércoles,Matutina,Papas fritas,Snack,1,0.6,0.6,Efectivo
+V0018,2026-09-03,Jueves,Vespertina,Agua,Bebida,4,0.5,2.0,Efectivo
+V0229,2026-10-12,Lunes,Matutina,Empanada,Comida,2,0.75,1.5,Tarjeta del colegio
+V0172,2026-09-30,Miércoles,Matutina,Sánduche,Comida,2,1.25,2.5,Tarjeta del colegio
+V0331,2026-10-28,Miércoles,Vespertina,Jugo natural,Bebida,1,0.8,0.8,Tarjeta del colegio
+V0313,2026-10-26,Lunes,Matutina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0042,2026-09-08,Martes,Matutina,Bolón,Comida,,1.5,1.5,Efectivo
+V0250,2026-10-15,Jueves,Vespertina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0318,2026-10-27,Martes,Vespertina,Agua,Bebida,4,0.5,2.0,Efectivo
+V0170,2026-09-30,Miércoles,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Efectivo
+V0108,2026-09-21,Lunes,Vespertina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0037,2026-09-07,Lunes,Vespertina,Yogur,Snack saludable,3,0.9,2.7,Efectivo
+V0156,2026-09-28,Lunes,Matutina,Fruta picada,Snack saludable,3,1.0,3.0,Efectivo
+V0040,2026-09-07,Lunes,Vespertina,COLA,Bebida,2,0.75,1.5,Transferencia
+V0322,2026-10-27,Martes,Matutina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0002,2026-09-01,Martes,Vespertina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0269,2026-10-19,Lunes,Matutina,Galletas,Snack,1,0.4,0.4,Tarjeta del colegio
+V0167,2026-09-30,Miércoles,Matutina,Galletas,Snack,1,0.4,0.4,Efectivo
+V0245,2026-10-14,Miércoles,Vespertina,bolón,Comida,2,1.5,3.0,Efectivo
+V0051,2026-09-09,Miércoles,Matutina,Jugo natural,Bebida,1,0.8,"0,8",Tarjeta del colegio
+V0280,2026-10-20,Martes,Matutina,Sánduche,Comida,2,1.25,2.5,Efectivo
+V0060,2026-09-10,Jueves,Vespertina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0259,2026-10-16,Viernes,Matutina,Cola,Bebida,1,0.75,0.75,Tarjeta del colegio
+V0127,2026-09-23,Miércoles,Matutina,Empanada,Comida,2,0.75,1.5,Efectivo
+V0121,2026-09-22,Martes,Vespertina,Empanada,Comida,3,0.75,2.25,Efectivo
+V0116,2026-09-22,Martes,Matutina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0225,2026-10-09,Viernes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Tarjeta del colegio
+V0228,2026-10-12,Lunes,Matutina,Cola,Bebida,1,0.75,0.75,Transferencia
+V0232,2026-10-12,Lunes,Vespertina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0097,2026-09-17,Jueves,Vespertina,Yogur,Snack saludable,3,0.9,2.7,Transferencia
+V0344,2026-10-30,Viernes,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0255,2026-10-15,Jueves,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0048,2026-09-09,Miércoles,Vespertina,Fruta picada,Snack saludable,4,,4.0,Efectivo
+V0144,2026-09-25,Viernes,Matutina,Jugo natural,Bebida,4,0.8,3.2,Efectivo
+V0147,2026-09-25,Viernes,Vespertina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0034,2026-09-07,Lunes,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0096,2026-09-17,Jueves,Matutina,Fruta picada,Snack saludable,1,1.0,1.0,TRANSFERENCIA
+V0059,2026-09-10,Jueves,Vespertina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0219,2026-10-09,Viernes,Vespertina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0262,2026-10-16,Viernes,Vespertina,Sánduche,Comida,1,,1.25,EFECTIVO
+V0350,2026-10-30,Viernes,Matutina,Jugo natural,Bebida,4,0.8,3.2,Efectivo
+V0277,2026-10-20,Martes,Matutina,Agua,Bebida,1,0.5,0.5,Transferencia
+V0035,2026-09-07,Lunes,Vespertina,Sánduche,Comida,1,1.25,1.25,Efectivo
+V0252,2026-10-15,Jueves,Matutina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0179,2026-10-01,Jueves,Vespertina,Bolón,Comida,2,1.5,3.0,Efectivo
+V0146,2026-09-25,Viernes,Vespertina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0327,2026-10-28,Miércoles,Vespertina,Fruta picada,Snack saludable,4,1.0,4.0,Transferencia
+V0304,2026-10-23,Viernes,Matutina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0345,2026-10-30,Viernes,Vespertina,Sánduche,Comida,4,1.25,5.0,Transferencia
+V0324,2026-10-27,Martes,Vespertina,Jugo natural,Bebida,1,0.8,0.8,Efectivo
+V0030,2026-09-04,Viernes,Vespertina,Empanada,Comida,3,0.75,2.25,Efectivo
+V0270,2026-10-19,Lunes,Vespertina,Galletas,Snack,3,0.4,1.2,Transferencia
+V0036,2026-09-07,Lunes,Vespertina,Cola,Bebida,1,0.75,0.75,Efectivo
+V0320,2026-10-27,Martes,Matutina,Empanada,Comida,4,0.75,3.0,Efectivo
+V0195,2026-10-06,Martes,Matutina,Jugo natural,Bebida,1,0.8,0.8,Efectivo
+V0022,2026-09-03,Jueves,Vespertina,Yogur,Snack saludable,,0.9,0.9,Transferencia
+V0351,2026-10-30,Viernes,Matutina,Jugo natural,Bebida,3,0.8,2.4,Efectivo
+V0095,2026-09-17,Jueves,Vespertina,Agua,Bebida,3,0.5,1.5,Efectivo
+V0164,2026-09-29,Martes,Vespertina,Jugo natural,Bebida,4,0.8,3.2,Tarjeta del colegio
+V0328,2026-10-28,Miércoles,Vespertina,Papas fritas,Snack,2,0.6,1.2,Efectivo
+V0091,2026-09-17,Jueves,Vespertina,Galletas,Snack,1,0.4,0.4,Tarjeta del colegio
+V0174,2026-10-01,Jueves,Vespertina,,Comida,4,1.25,5.0,Efectivo
+V0041,2026-09-08,Martes,Vespertina,Papas fritas,Snack,1,0.6,0.6,Efectivo
+V0001,2026-09-01,Martes,Matutina,Cola,Bebida,2,0.75,1.5,Tarjeta del colegio
+V0306,2026-10-26,Lunes,Matutina,Yogur,Snack saludable,3,0.9,2.7,Efectivo
+V0046,2026-09-08,Martes,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Efectivo
+V0038,2026-09-07,Lunes,Vespertina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0007,2026-09-02,Miércoles,Matutina,Fruta picada,Snack saludable,3,1.0,3.0,Efectivo
+V0347,2026-10-30,Viernes,Matutina,Empanada,Comida,3,0.75,2.25,Transferencia
+V0208,2026-10-07,Miércoles,Matutina,Galletas,Snack,2,0.4,0.8,Efectivo
+V0349,2026-10-30,Viernes,Matutina,Empanada,Comida,4,0.75,3.0,Transferencia
+V0020,2026-09-03,Jueves,Vespertina,Galletas,Snack,4,0.4,1.6,efectivo
+V0310,2026-10-26,Lunes,Matutina,,Comida,3,0.75,2.25,Transferencia
+V0276,2026-10-20,Martes,Vespertina,Fruta picada,Snack saludable,1,1.0,1.0,Transferencia
+V0332,2026-10-28,Miércoles,Matutina,Agua,Bebida,1,0.5,0.5,Efectivo
+V0065,2026-09-11,Viernes,Matutina,Galletas,Snack,5,0.4,2.0,Efectivo
+V0295,2026-10-22,Jueves,Matutina,Fruta picada,Snack saludable,3,1.0,3.0,Efectivo
+V0027,2026-09-04,Viernes,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Tarjeta del colegio
+V0005,2026-09-01,Martes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Transferencia
+V0264,2026-10-19,Lunes,Vespertina,Galletas,Snack,2,0.4,0.8,Transferencia
+V0105,2026-09-18,Viernes,Matutina,Yogur,Snack saludable,250,0.9,1.8,Transferencia
+V0168,2026-09-30,Miércoles,Matutina,Fruta picada,Snack saludable,4,1.0,4.0,Efectivo
+V0143,2026-09-25,Viernes,Vespertina,Papas fritas,Snack,2,0.6,1.2,Tarjeta del colegio
+V0323,2026-10-27,Martes,Matutina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0010,2026-09-02,Miércoles,Vespertina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0191,2026-10-05,Lunes,Matutina,Galletas,Snack,3,0.4,1.2,Transferencia
+V0142,2026-09-25,Viernes,Matutina,Papas fritas,Snack,4,0.6,2.4,Tarjeta del colegio
+V0087,2026-09-16,Miércoles,Matutina,,Snack saludable,4,1.0,4.0,Tarjeta del colegio
+V0107,2026-09-18,Viernes,Vespertina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0200,2026-10-07,Miércoles,Matutina,Empanada,Comida,4,0.75,3.0,Efectivo
+V0094,2026-09-17,Jueves,Matutina,Galletas,Snack,2,0.4,0.8,Tarjeta del colegio
+V0162,2026-09-29,Martes,Matutina,Yogur,Snack saludable,3,0.9,2.7,Efectivo
+V0319,2026-10-27,Martes,Matutina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0058,2026-09-10,Jueves,Vespertina,Empanada,Comida,2,0.75,1.5,Transferencia
+V0297,2026-10-22,Jueves,Vespertina,Sánduche,Comida,2,1.25,2.5,Efectivo
+V0202,2026-10-07,Miércoles,Vespertina,Empanada,Comida,1,0.75,0.75,Efectivo
+V0044,2026-09-08,Martes,Matutina,Papas fritas,Snack,2,0.6,1.2,Efectivo
+V0032,2026-09-07,Lunes,Matutina,Galletas,Snack,3,0.4,1.2,Efectivo
+V0166,2026-09-30,Miércoles,Matutina,Jugo natural,Bebida,1,0.8,0.8,Efectivo
+V0205,2026-10-07,Miércoles,Vespertina,PAPAS FRITAS,Snack,2,0.6,1.2,Efectivo
+V0122,2026-09-22,Martes,Vespertina,Galletas,Snack,4,0.4,1.6,Tarjeta del colegio
+V0239,2026-10-13,Martes,Vespertina,Jugo natural,Bebida,3,0.8,2.4,Transferencia
+V0184,2026-10-02,Viernes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Efectivo
+V0186,2026-10-02,Viernes,Matutina,Galletas,Snack,5,0.4,2.0,Efectivo
+V0019,2026-09-03,Jueves,Vespertina,Agua,Bebida,1,0.5,0.5,Efectivo
+V0125,2026-09-23,Miércoles,Vespertina,Jugo natural,Bebida,3,0.8,2.4,Transferencia
+V0185,2026-10-02,Viernes,Vespertina,Cola,Bebida,1,0.75,0.75,Efectivo
+V0334,2026-10-28,Miércoles,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Tarjeta del colegio
+V0112,2026-09-21,Lunes,Vespertina,Galletas,Snack,2,0.4,0.8,Efectivo
+V0214,2026-10-08,Jueves,Vespertina,Sánduche,Comida,4,1.25,5.0,Transferencia
+V0206,2026-10-07,Miércoles,Matutina,Yogur,Snack saludable,2,0.9,1.8,Efectivo
+V0181,2026-10-01,Jueves,Matutina,Agua,Bebida,1,0.5,0.5,Transferencia
+V0188,2026-10-05,Lunes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Transferencia
+V0098,2026-09-18,Viernes,Matutina,Bolón,Comida,2,1.5,3.0,Efectivo
+V0287,2026-10-21,Miércoles,Vespertina,Cola,Bebida,2,0.75,1.5,Tarjeta del colegio
+V0093,2026-09-17,Jueves,Vespertina,Fruta picada,Snack saludable,3,1.0,3.0,Efectivo
+V0192,2026-10-05,Lunes,Matutina,Papas fritas,Snack,1,0.6,0.6,Efectivo
+V0052,2026-09-09,Miércoles,Vespertina,Cola,Bebida,2,0.75,1.5,Tarjeta del colegio
+V0260,2026-10-16,Viernes,Vespertina,Galletas,Snack,4,0.4,1.6,Transferencia
+V0009,2026-09-02,Miércoles,Vespertina,Galletas,Snack,1,0.4,0.4,Transferencia
+V0317,2026-10-27,Martes,Vespertina,,Comida,3,0.75,2.25,Efectivo
+V0221,09/10/2026,Viernes,Matutina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0082,2026-09-15,Martes,Matutina,Empanada,Comida,4,0.75,3.0,Efectivo
+V0223,2026-10-09,Viernes,Vespertina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0102,2026-09-18,Viernes,Matutina,Jugo natural,Bebida,1,0.8,0.8,Tarjeta del colegio
+V0199,2026-10-06,Martes,Vespertina,Empanada,Comida,4,0.75,3.0,Transferencia
+V0329,2026-10-28,Miércoles,Vespertina,Fruta picada,Snack saludable,2,1.0,2.0,Transferencia
+V0126,2026-09-23,Miércoles,Matutina,Cola,Bebida,,0.75,1.5,EFECTIVO
+V0243,2026-10-14,Miércoles,Matutina,Sánduche,Comida,2,,2.5,Efectivo
+V0057,2026-09-10,Jueves,Vespertina,Sánduche,Comida,2,1.25,2.5,Efectivo
+V0067,2026-09-11,Viernes,Vespertina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0053,2026-09-09,Miércoles,Matutina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0086,2026-09-16,Miércoles,Vespertina,Yogur,Snack saludable,3,0.9,2.7,Efectivo
+V0283,2026-10-21,Miércoles,Matutina,Fruta picada,Snack saludable,1,1.0,1.0,Transferencia
+V0154,2026-09-28,Lunes,Vespertina,Galletas,Snack,1,0.4,0.4,Efectivo
+V0325,2026-10-28,Miércoles,Vespertina,Yogur,Snack saludable,2,0.9,1.8,Efectivo
+V0149,2026-09-25,Viernes,Matutina,Bolón,Comida,2,1.5,3.0,Transferencia
+V0177,2026-10-01,Jueves,Matutina,Yogur,Snack saludable,4,0.9,3.6,Transferencia
+V0288,2026-10-21,Miércoles,Vespertina,Fruta picada,Snack saludable,2,1.0,2.0,Efectivo
+V0104,2026-09-18,Viernes,Vespertina,Galletas,Snack,2,0.4,0.8,Efectivo
+V0140,2026-09-25,Viernes,Vespertina,Papas fritas,Snack,5,0.6,3.0,Efectivo
+V0351,2026-10-30,Viernes,Matutina,Jugo natural,Bebida,3,0.8,2.4,Efectivo
+V0033,2026-09-07,Lunes,Matutina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0043,2026-09-08,Martes,Vespertina,Jugo natural,Bebida,1,0.8,0.8,Efectivo
+V0282,2026-10-21,Miércoles,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0011,2026-09-02,Miércoles,Vespertina,Fruta picada,Snack saludable,1,,1.0,Efectivo
+V0117,2026-09-22,Martes,Vespertina,Yogur,Snack saludable,4,0.9,3.6,Efectivo
+V0016,2026-09-03,Jueves,Matutina,Jugo natural,Bebida,4,0.8,3.2,Transferencia
+V0103,2026-09-18,Viernes,Matutina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0089,2026-09-16,Miércoles,Vespertina,,Comida,3,1.25,3.75,Efectivo
+V0246,2026-10-14,Miércoles,Matutina,Papas fritas,Snack,1,0.6,0.6,Efectivo
+V0315,2026-10-27,Martes,Matutina,Jugo natural,Bebida,3,0.8,2.4,Transferencia
+V0258,2026-10-16,Viernes,Vespertina,SÁNDUCHE,Comida,2,1.25,2.5,Efectivo
+V0025,2026-09-04,Viernes,Vespertina,Fruta picada,Snack saludable,1,1.0,1.0,Transferencia
+V0045,08/09/2026,Martes,Vespertina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0056,2026-09-10,Jueves,Matutina,Papas fritas,Snack,1,0.6,0.6,Transferencia
+V0296,2026-10-22,Jueves,Matutina,Sánduche,Comida,3,1.25,3.75,Efectivo
+V0049,2026-09-09,Miércoles,Vespertina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0303,2026-10-23,Viernes,Vespertina,Bolón,Comida,4,1.5,"6,0",Efectivo
+V0017,2026-09-03,Jueves,Vespertina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0312,2026-10-26,Lunes,Matutina,Empanada,Comida,3,0.75,2.25,Efectivo
+V0292,2026-10-22,Jueves,Matutina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0072,2026-09-14,Lunes,Matutina,Sánduche,Comida,1,1.25,1.25,Efectivo
+V0241,2026-10-13,Martes,Vespertina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0100,2026-09-18,Viernes,Matutina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0224,2026-10-09,Viernes,Matutina,Sánduche,Comida,2,1.25,2.5,Transferencia
+V0290,2026-10-22,Jueves,Vespertina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0197,2026-10-06,Martes,Matutina,Bolón,Comida,2,1.5,3.0,Transferencia
+V0092,2026-09-17,Jueves,Matutina,Fruta picada,Snack saludable,1,1.0,"1,0",Efectivo
+V0176,2026-10-01,Jueves,Matutina,Sánduche,Comida,1,1.25,1.25,Efectivo
+V0074,2026-09-14,Lunes,Matutina,Galletas,Snack,3,0.4,1.2,Efectivo
+V0119,2026-09-22,Martes,Matutina,Yogur,Snack saludable,4,0.9,3.6,Efectivo
+V0120,2026-09-22,Martes,Matutina,Cola,Bebida,4,0.75,3.0,Transferencia
+V0054,2026-09-09,Miércoles,Matutina,Galletas,Snack,1,0.4,0.4,Transferencia
+V0028,2026-09-04,Viernes,Matutina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0275,2026-10-20,Martes,Vespertina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0237,2026-10-13,Martes,Matutina,Yogur,Snack saludable,3,0.9,2.7,Transferencia
+V0032,2026-09-07,Lunes,Matutina,Galletas,Snack,3,0.4,1.2,Efectivo
+V0340,2026-10-29,Jueves,Vespertina,Galletas,Snack,2,0.4,0.8,Efectivo
+V0250,2026-10-15,Jueves,Vespertina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0153,2026-09-28,Lunes,Matutina,Empanada,Comida,2,0.75,1.5,Efectivo
+V0006,2026-09-01,Martes,Vespertina,Jugo natural,Bebida,3,0.8,2.4,Efectivo
+V0231,2026-10-12,Lunes,Matutina,Cola,Bebida,1,,0.75,Efectivo
+V0267,2026-10-19,Lunes,Matutina,Agua,Bebida,4,0.5,2.0,Efectivo
+V0278,2026-10-20,Martes,Vespertina,Fruta picada,Snack saludable,4,1.0,4.0,Efectivo
+V0252,2026-10-15,Jueves,Matutina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0031,2026-09-04,Viernes,Vespertina,Cola,Bebida,2,0.75,1.5,Efectivo
+V0196,2026-10-06,Martes,Vespertina,Bolón,Comida,3,1.5,4.5,Efectivo
+V0023,2026-09-03,Jueves,Vespertina,Cola,Bebida,,0.75,0.75,Efectivo
+V0187,2026-10-02,Viernes,Vespertina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0352,2026-10-30,Viernes,Matutina,Jugo natural,Bebida,3,0.8,2.4,Efectivo
+V0240,2026-10-13,Martes,Vespertina,Cola,Bebida,2,0.75,1.5,Efectivo
+V0314,2026-10-26,Lunes,Vespertina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0268,2026-10-19,Lunes,Vespertina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0084,2026-09-16,Miércoles,Matutina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0346,2026-10-30,Viernes,Matutina,Empanada,Comida,1,0.75,0.75,Efectivo
+V0101,18/09/2026,Viernes,Matutina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0151,2026-09-28,Lunes,Matutina,Bolón,Comida,3,1.5,4.5,Tarjeta del colegio
+V0014,2026-09-02,Miércoles,Matutina,Empanada,Comida,2,0.75,1.5,Transferencia
+V0301,2026-10-23,Viernes,Vespertina,Papas fritas,Snack,2,0.6,1.2,Efectivo
+V0080,2026-09-15,Martes,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0159,2026-09-28,Lunes,Matutina,Empanada,Comida,2,0.75,1.5,Tarjeta del colegio
+V0069,2026-09-11,Viernes,Vespertina,Agua,Bebida,3,0.5,1.5,Transferencia
+V0271,2026-10-19,Lunes,Vespertina,SÁNDUCHE,Comida,4,1.25,5.0,Transferencia
+V0008,2026-09-02,Miércoles,Vespertina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0090,2026-09-17,Jueves,Matutina,Bolón,Comida,1,1.5,1.5,Efectivo
+V0013,2026-09-02,Miércoles,Vespertina,Agua,Bebida,4,0.5,2.0,Efectivo
+V0294,2026-10-22,Jueves,Matutina,Agua,Bebida,1,0.5,0.5,Efectivo
+V0088,2026-09-16,Miércoles,Vespertina,Cola,Bebida,1,0.75,0.75,Transferencia
+V0265,2026-10-19,Lunes,Matutina,Galletas,Snack,4,0.4,1.6,Efectivo
+V0078,2026-09-15,Martes,Vespertina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0333,2026-10-28,Miércoles,Matutina,Jugo natural,Bebida,3,0.8,2.4,Transferencia
+V0209,2026-10-07,Miércoles,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0115,2026-09-22,Martes,Matutina,Agua,Bebida,3,0.5,1.5,Efectivo
+V0136,2026-09-24,Jueves,Vespertina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0193,2026-10-05,Lunes,Matutina,Jugo natural,Bebida,2,0.8,1.6,Efectivo
+V0083,2026-09-16,Miércoles,Matutina,Papas fritas,Snack,4,0.6,2.4,Transferencia
+V0234,2026-10-12,Lunes,Vespertina,Cola,Bebida,2,0.75,1.5,Efectivo
+V0061,2026-09-10,Jueves,Matutina,Agua,Bebida,1,0.5,0.5,Efectivo
+V0137,2026-09-24,Jueves,Vespertina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0071,2026-09-14,Lunes,Vespertina,Empanada,Comida,,0.75,1.5,Efectivo
+V0047,2026-09-09,Miércoles,Vespertina,Bolón,Comida,4,1.5,6.0,Efectivo
+V0281,2026-10-21,Miércoles,Vespertina,Galletas,Snack,1,0.4,0.4,Transferencia
+V0131,2026-09-24,Jueves,Matutina,Empanada,Comida,2,0.75,1.5,Tarjeta del colegio
+V0101,18/09/2026,Viernes,Matutina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0238,2026-10-13,Martes,Vespertina,Galletas,Snack,3,0.4,1.2,Transferencia
+V0298,2026-10-22,Jueves,Matutina,Agua,Bebida,3,0.5,1.5,Efectivo
+V0163,2026-09-29,Martes,Vespertina,Fruta picada,Snack saludable,4,1.0,4.0,Tarjeta del colegio
+V0076,2026-09-15,Martes,Matutina,Bolón,Comida,4,1.5,6.0,Tarjeta del colegio
+V0266,2026-10-19,Lunes,Vespertina,Papas fritas,Snack,4,0.6,2.4,Efectivo
+V0213,2026-10-08,Jueves,Matutina,Sánduche,Comida,1,1.25,1.25,Transferencia
+V0256,2026-10-15,Jueves,Vespertina,,Comida,4,0.75,3.0,Efectivo
+V0337,2026-10-29,Jueves,Vespertina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0050,2026-09-09,Miércoles,Vespertina,papas fritas,Snack,1,0.6,0.6,Transferencia
+V0169,2026-09-30,Miércoles,Vespertina,Bolón,Comida,3,1.5,4.5,Transferencia
+V0118,2026-09-22,Martes,Vespertina,Cola,Bebida,3,0.75,2.25,Efectivo
+V0203,2026-10-07,Miércoles,Matutina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0217,2026-10-09,Viernes,Vespertina,Jugo natural,Bebida,2,0.8,1.6,Efectivo
+V0029,2026-09-04,Viernes,Matutina,Sánduche,Comida,2,1.25,2.5,Efectivo
+V0343,2026-10-30,Viernes,Matutina,Sánduche,Comida,3,1.25,3.75,Transferencia
+V0279,2026-10-20,Martes,Matutina,Agua,Bebida,2,0.5,1.0,Efectivo
+V0134,2026-09-24,Jueves,Vespertina,Cola,Bebida,1,0.75,0.75,Transferencia
+V0161,2026-09-29,Martes,Matutina,Bolón,Comida,2,1.5,3.0,Transferencia
+V0175,2026-10-01,Jueves,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0242,2026-10-13,Martes,Matutina,Cola,Bebida,4,0.75,3.0,Efectivo
+V0207,2026-10-07,Miércoles,Vespertina,Fruta picada,Snack saludable,1,1.0,1.0,Efectivo
+V0341,2026-10-29,Jueves,Matutina,Agua,Bebida,3,0.5,1.5,Tarjeta del colegio
+V0012,2026-09-02,Miércoles,Vespertina,Galletas,Snack,4,0.4,1.6,Tarjeta del colegio
+V0251,2026-10-15,Jueves,Matutina,Sánduche,Comida,4,1.25,5.0,Efectivo
+V0150,2026-09-28,Lunes,Matutina,Empanada,Comida,3,0.75,2.25,Transferencia
+V0055,2026-09-10,Jueves,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0307,2026-10-26,Lunes,Vespertina,Yogur,Snack saludable,1,0.9,0.9,Efectivo
+V0305,2026-10-26,Lunes,Vespertina,Empanada,Comida,2,0.75,999.0,Transferencia
+V0299,2026-10-23,Viernes,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0070,2026-09-14,Lunes,Vespertina,Agua,Bebida,3,0.5,1.5,Efectivo
+V0062,2026-09-10,Jueves,Vespertina,Agua,Bebida,1,0.5,0.5,Efectivo
+V0286,2026-10-21,Miércoles,Matutina,Papas fritas,Snack,3,0.6,1.8,Efectivo
+V0189,2026-10-05,Lunes,Vespertina,Papas fritas,Snack,2,0.6,1.2,Efectivo
+V0063,2026-09-11,Viernes,Vespertina,Empanada,Comida,1,0.75,0.75,Efectivo
+V0215,2026-10-08,Jueves,Vespertina,Cola,Bebida,,0.75,0.75,Transferencia
+V0263,2026-10-19,Lunes,Vespertina,Agua,Bebida,4,0.5,2.0,Tarjeta del colegio
