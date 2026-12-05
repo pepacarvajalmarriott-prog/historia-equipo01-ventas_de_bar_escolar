@@ -4,7 +4,9 @@
 
 **Preguntas:** 
 ¿Qué productos son los más vendidos en el bar escolar según la cantidad de unidades? 
+
 ¿En qué jornada, matutina o vespertina, se generan mayores ventas en dólares? 
+
 ¿Cuál es la forma de pago más utilizada por los estudiantes? 
 
 
