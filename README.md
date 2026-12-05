@@ -1,41 +1,10 @@
-Campo 
-
-Información
-
-Equipo
-
-equipo_01
-
-Integrantes y roles
-
-Sergio Bajaña (), Maria Jose Carvajal ()
-
-Tema
-
-Ventas bar escolar
-
-Dataset
-
-ventas_bar_escolar.csv
-
-Filas y columnas
-
-362 filas y 10 columnas (antes de limpiar)
-
-Pregunta 1
-
-¿Qué productos son los más vendidos en el bar escolar según la cantidad de unidades? 
-
-Pregunta 2
-
+EJEMPLO
+# ventas de bar escolar
+**Integrantes:** María José Carvajal y Sergio 
+**Preguntas:** ¿Qué productos son los más vendidos en el bar escolar según la cantidad de unidades? 
 ¿En qué jornada, matutina o vespertina, se generan mayores ventas en dólares? 
-
-Pregunta 3
-
 ¿Cuál es la forma de pago más utilizada por los estudiantes? 
 
-Estado
 
-Dataset limpio en data/clean · Diccionario listo · Registro listo
-
-
+**Hallazgo principal:** ambas jornadas generan prácticamente los mismos ingresos, con una diferencia de solo $0,20. Además, las papas fritas son el producto más vendido y el efectivo es el método de pago predominante.
+**Historia en Tableau:** [[Ver historia](link)](https://public.tableau.com/app/profile/sergio.bajana/viz/Proyecto_01_17946843448270/Historia1)
